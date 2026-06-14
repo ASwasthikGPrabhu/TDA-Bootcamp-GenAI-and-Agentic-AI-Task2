@@ -56,15 +56,25 @@ The Great MasterMind Chat Bot is an AI-powered web application built using React
 ## Project Structure
 
 frontend/
+
 ├── src/
+
 │ ├── components/
+
 │ ├── services/
+
 │ ├── App.jsx
+
 │ └── App.css
+
 │
+
 backend/
+
 ├── server.js
+
 ├── package.json
+
 └── .env
 
 ## Author
